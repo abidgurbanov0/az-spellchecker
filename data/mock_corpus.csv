@@ -1,0 +1,50 @@
+correct,erroneous,error_type
+Mən hər gün kitab oxuyuram.,Men her gun kitab oxuyuram.,diacritic_drop
+Mən hər gün kitab oxuyuram.,Mən gün kitab oxuyuram.,word_omission
+Bu şəhərdə çox gözəl parklar var.,Bu seherde cox gozel parklar var.,diacritic_drop
+Bu şəhərdə çox gözəl parklar var.,Bu şəhərdə çox gözəl parklar va.r,char_swap
+Bu şəhərdə çox gözəl parklar var.,Bu şəhərdə gözəl parklar var.,word_omission
+Bu şəhərdə çox gözəl parklar var.,Bu şəhəryə çox gözəl parklar var.,suffix_confusion
+Uşaqlar məktəbə gedirlər.,Usaqlar mektebe gedirler.,diacritic_drop
+Uşaqlar məktəbə gedirlər.,Uşqalar məktəbə gedirlər.,char_swap
+Uşaqlar məktəbə gedirlər.,Uşaqlər məktəbə gedirlər.,suffix_confusion
+Ana axşam yemək bişirir.,Ana axsam yemek bisirir.,diacritic_drop
+Dostum mənə kömək etdi.,Dostum mene komek etdi.,diacritic_drop
+Dostum mənə kömək etdi.,Dostmu mənə kömək etdi.,char_swap
+Bu il hava çox isti keçdi.,Bu il hava cox isti kecdi.,diacritic_drop
+Bu il hava çox isti keçdi.,Bu hava çox isti keçdi.,word_omission
+Müəllim dərsi izah etdi.,Muellim dersi izah etdi.,diacritic_drop
+Müəllim dərsi izah etdi.,Müləlim dərsi izah etdi.,char_swap
+Tələbələr imtahana hazırlaşırlar.,Telebeler imtahana hazirlasirlar.,diacritic_drop
+Tələbələr imtahana hazırlaşırlar.,Tələbləər imtahana hazırlaşırlar.,char_swap
+Tələbələr imtahana hazırlaşırlar.,Tələbəlar imtahana hazırlaşırlar.,suffix_confusion
+Atam hər səhər işə gedir.,Atam her seher ise gedir.,diacritic_drop
+Atam hər səhər işə gedir.,Atam hər səhər işə gdeir.,char_swap
+Atam hər səhər işə gedir.,Atam hər səhər gedir.,word_omission
+Biz sabah bazara gedəcəyik.,Biz sabah bazara gedeceyik.,diacritic_drop
+Biz sabah bazara gedəcəyik.,Biz sabha bazara gedəcəyik.,char_swap
+Onlar universitetdə oxuyurlar.,Onlar universitetde oxuyurlar.,diacritic_drop
+Onlar universitetdə oxuyurlar.,Onlar universitetdə oxuyurlra.,char_swap
+Onlar universitetdə oxuyurlar.,Onlar universitetyə oxuyurlar.,suffix_confusion
+Bu kitab çox maraqlıdır.,Bu kitab cox maraqlidir.,diacritic_drop
+Bu kitab çox maraqlıdır.,Bu kiatb çox maraqlıdır.,char_swap
+Şəhərin küçələri təmizdir.,Şeherin kuceleri temizdir.,diacritic_drop
+Şəhərin küçələri təmizdir.,Şəhərin küçələri təmzidir.,char_swap
+Qardaşım futbol oynamağı sevir.,Qardasim futbol oynamagi sevir.,diacritic_drop
+Qardaşım futbol oynamağı sevir.,Qadraşım futbol oynamağı sevir.,char_swap
+Bacım musiqi dinləməyi xoşlayır.,Bacim musiqi dinlemeyi xoslayir.,diacritic_drop
+Bacım musiqi dinləməyi xoşlayır.,Bacım musiqi dinləməyi xoşalyır.,char_swap
+Yay tətilində dənizə getdik.,Yay tetilinde denize getdik.,diacritic_drop
+Yay tətilində dənizə getdik.,Yay tətilində dəinzə getdik.,char_swap
+Yay tətilində dənizə getdik.,Yay tətilinyə dənizə getdik.,suffix_confusion
+Payızda yarpaqlar saralır.,Payizda yarpaqlar saralir.,diacritic_drop
+Payızda yarpaqlar saralır.,Payzıda yarpaqlar saralır.,char_swap
+Payızda yarpaqlar saralır.,Payızya yarpaqlar saralır.,suffix_confusion
+Qışda çox qar yağır.,Qisda cox qar yagir.,diacritic_drop
+Qışda çox qar yağır.,Qşıda çox qar yağır.,char_swap
+Qışda çox qar yağır.,Qışya çox qar yağır.,suffix_confusion
+Bahar gəldikdə güllər açır.,Bahar geldikde guller acir.,diacritic_drop
+Bahar gəldikdə güllər açır.,Bahar gəldikdə güllər aıçr.,char_swap
+Bahar gəldikdə güllər açır.,Bahar gəldikyə güllər açır.,suffix_confusion
+Bu gün hava günəşlidir.,Bu gun hava guneslidir.,diacritic_drop
+Bu gün hava günəşlidir.,Bu gün haav günəşlidir.,char_swap
